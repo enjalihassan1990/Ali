@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer boundary glow/decor -->
+    <path
+        android:pathData="M 12 12 Q 54 4 96 12 Q 104 54 96 96 Q 54 104 12 96 Q 4 54 12 12 Z"
+        android:fillColor="#15151A" />
+        
+    <!-- Connector segment lines matching player theme colors -->
+    <!-- Player 1 Coral Red Wall -->
+    <path
+        android:pathData="M 36 36 L 72 36"
+        android:strokeColor="#FF5252"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+        
+    <!-- Player 2 Cyan Blue Wall -->
+    <path
+        android:pathData="M 36 36 L 36 72"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+
+    <!-- Unfinished gameplay indicator -->
+    <path
+        android:pathData="M 36 72 L 54 72"
+        android:strokeColor="#FF5252"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+
+    <!-- Guide lines under construction -->
+    <path
+        android:pathData="M 72 36 L 72 72"
+        android:strokeColor="#2F2F37"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Elegant white grid dots representing nodes -->
+    <group>
+        <!-- Node 1 -->
+        <path
+            android:pathData="M 36 36 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+            android:fillColor="#2C2C35" />
+        <path
+            android:pathData="M 36 36 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0"
+            android:fillColor="#FFFFFF" />
+
+        <!-- Node 2 -->
+        <path
+            android:pathData="M 72 36 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+            android:fillColor="#2C2C35" />
+        <path
+            android:pathData="M 72 36 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0"
+            android:fillColor="#FFFFFF" />
+
+        <!-- Node 3 -->
+        <path
+            android:pathData="M 36 72 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+            android:fillColor="#2C2C35" />
+        <path
+            android:pathData="M 36 72 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0"
+            android:fillColor="#FFFFFF" />
+
+        <!-- Node 4 -->
+        <path
+            android:pathData="M 72 72 m -6,0 a 6,6 0 1,1 12,0 a 6,6 0 1,1 -12,0"
+            android:fillColor="#2C2C35" />
+        <path
+            android:pathData="M 72 72 m -4,0 a 4,4 0 1,1 8,0 a 4,4 0 1,1 -8,0"
+            android:fillColor="#FFFFFF" />
+    </group>
+</vector>

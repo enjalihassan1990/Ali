@@ -1,0 +1,6 @@
+{
+  "name": "Dots and Boxes",
+  "description": "A classic 2-player grid game where players connect dots to close boxes and claim territory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
